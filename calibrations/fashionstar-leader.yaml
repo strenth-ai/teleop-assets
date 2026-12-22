@@ -1,0 +1,11 @@
+# Fashion Star Star Arm 102-LD. All angles and offsets are radians.
+# https://fashionstar.com.hk/wiki/robot-arm/star-arm-102/specifications/
+robot: fashionstar
+joints:
+  j1: {min: -1.919862177, max: 1.919862177, offset: 0} # +/-110 degrees
+  j2: {min: 0, max: 3.141592654, offset: 0}            # 0..180
+  j3: {min: 0, max: 4.712388980, offset: 0}            # 0..270
+  j4: {min: -1.570796327, max: 1.570796327, offset: 0} # +/-90
+  j5: {min: -1.134464014, max: 1.134464014, offset: 0} # +/-65
+  j6: {min: -2.617993878, max: 2.617993878, offset: 0} # +/-150
+gripper: {closed: 0, open: 1.570796327, offset: 0}      # 0..90

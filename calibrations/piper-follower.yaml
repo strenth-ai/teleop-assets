@@ -1,0 +1,11 @@
+# AgileX PiPER standard. SDK defaults from piper_param/piper_param_manager.py.
+# Arm angles and offsets are radians. Gripper aperture and offset are metres.
+robot: piper
+joints:
+  j1: {min: -2.6179, max: 2.6179, offset: 0}
+  j2: {min: 0, max: 3.14, offset: 0}
+  j3: {min: -2.967, max: 0, offset: 0, scale: -1} # Star Arm 102-LD elbow is positive; PiPER elbow is negative.
+  j4: {min: -1.745, max: 1.745, offset: 0}
+  j5: {min: -1.22, max: 1.22, offset: 0}
+  j6: {min: -2.09439, max: 2.09439, offset: 0}
+gripper: {closed: 0, open: 0.07, offset: 0}
