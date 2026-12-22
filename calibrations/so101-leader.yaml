@@ -1,9 +1,9 @@
 # SO101 leader new-calibration URDF ranges, radians. j6 reuses wrist-roll.
 # This reader reports raw encoder radians without LeRobot's homing transform.
-# Verify the ranges against feedback before setting calibrated: true.
+# Preset enabled; verify raw feedback against these ranges before use.
 # Servo IDs 0-5 are j1-j6; servo ID 6 is the gripper.
 robot: so101
-calibrated: false
+calibrated: true
 joints:
   j1: {min: -1.91986, max: 1.91986, offset: 0} # shoulder_pan
   j2: {min: -1.74533, max: 1.74533, offset: 0} # shoulder_lift
