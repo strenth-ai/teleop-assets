@@ -1,6 +1,7 @@
 # AgileX PiPER standard. SDK defaults from piper_param/piper_param_manager.py.
 # Arm angles and offsets are radians. Gripper aperture and offset are metres.
 robot: piper
+calibrated: false # Recheck every SO101-to-Piper sign, offset, and limit before setting true.
 joints:
   j1: {min: -2.6179, max: 2.6179, offset: 0}
   j2: {min: 0, max: 3.14, offset: 0}

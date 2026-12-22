@@ -1,0 +1,12 @@
+# SO101 6-joint leader template. Fill measured radians before enabling.
+# Servo IDs 0-5 are j1-j6; servo ID 6 is the gripper.
+robot: so101
+calibrated: false
+joints:
+  j1: {min: null, max: null, offset: 0}
+  j2: {min: null, max: null, offset: 0}
+  j3: {min: null, max: null, offset: 0}
+  j4: {min: null, max: null, offset: 0}
+  j5: {min: null, max: null, offset: 0}
+  j6: {min: null, max: null, offset: 0}
+gripper: {closed: null, open: null, offset: 0}
