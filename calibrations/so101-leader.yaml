@@ -1,12 +1,14 @@
-# SO101 6-joint leader template. Fill measured radians before enabling.
+# SO101 leader new-calibration URDF ranges, radians. j6 reuses wrist-roll.
+# This reader reports raw encoder radians without LeRobot's homing transform.
+# Verify the ranges against feedback before setting calibrated: true.
 # Servo IDs 0-5 are j1-j6; servo ID 6 is the gripper.
 robot: so101
 calibrated: false
 joints:
-  j1: {min: null, max: null, offset: 0}
-  j2: {min: null, max: null, offset: 0}
-  j3: {min: null, max: null, offset: 0}
-  j4: {min: null, max: null, offset: 0}
-  j5: {min: null, max: null, offset: 0}
-  j6: {min: null, max: null, offset: 0}
-gripper: {closed: null, open: null, offset: 0}
+  j1: {min: -1.91986, max: 1.91986, offset: 0} # shoulder_pan
+  j2: {min: -1.74533, max: 1.74533, offset: 0} # shoulder_lift
+  j3: {min: -1.69, max: 1.69, offset: 0} # elbow_flex
+  j4: {min: -1.65806, max: 1.65806, offset: 0} # wrist_flex
+  j5: {min: -2.74385, max: 2.84121, offset: 0} # wrist_roll
+  j6: {min: -2.74385, max: 2.84121, offset: 0} # added joint: wrist-roll range
+gripper: {closed: 0, open: 0.785398163397, offset: 0} # leader URDF trigger, provisional
